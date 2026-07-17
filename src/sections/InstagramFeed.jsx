@@ -4,8 +4,8 @@ const INSTAGRAM_URL = 'https://www.instagram.com/tfnrunway'
 
 export default function InstagramFeed() {
   return (
-    <section id="portfolio" className="mx-auto max-w-7xl px-6 pb-24 sm:pb-32 lg:px-10">
-      <Reveal>
+    <section id="portfolio" className="w-full pb-24 sm:pb-32">
+      <Reveal className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <p className="mb-4 text-[12px] font-medium tracking-[0.34em] uppercase text-gold">Portfolio</p>
@@ -22,16 +22,17 @@ export default function InstagramFeed() {
         </div>
       </Reveal>
 
+      {/* Full-bleed embed — height tracks width so the 6-post grid shows fully with no inner scroll */}
       <Reveal delay={0.15} className="mt-14">
-        <div className="w-full border border-white/15 bg-panel">
-          <iframe
-            src={`${INSTAGRAM_URL}/embed`}
-            title="TFN Instagram portfolio — @tfnrunway"
-            loading="lazy"
-            className="h-[75vh] min-h-[620px] w-full bg-white sm:h-[85vh]"
-            allowtransparency="true"
-          />
-        </div>
+        <iframe
+          src={`${INSTAGRAM_URL}/embed`}
+          title="TFN Instagram portfolio — @tfnrunway"
+          loading="lazy"
+          scrolling="no"
+          className="block w-full bg-white"
+          style={{ height: 'calc(66.7vw + 320px)', minHeight: '820px' }}
+          allowtransparency="true"
+        />
       </Reveal>
     </section>
   )
