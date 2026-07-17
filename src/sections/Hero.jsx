@@ -19,7 +19,7 @@ export default function Hero() {
       {/* Backdrop — muted runway video with slow Ken Burns drift */}
       <div className="absolute inset-0">
         <video
-          src="/media/runway-1.mp4"
+          src={`${import.meta.env.BASE_URL}media/runway-1.mp4`}
           poster={heroPoster}
           autoPlay
           muted

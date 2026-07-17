@@ -31,7 +31,7 @@ export default function VideoGuide() {
           <div className="relative mx-auto aspect-video max-w-3xl overflow-hidden border border-white/15 bg-black">
             {playing ? (
               <video
-                src="/media/audition-guide.mp4"
+                src={`${import.meta.env.BASE_URL}media/audition-guide.mp4`}
                 controls
                 autoPlay
                 className="h-full w-full object-contain"
