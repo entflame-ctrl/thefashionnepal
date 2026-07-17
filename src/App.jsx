@@ -10,6 +10,7 @@ import Services from './sections/Services'
 import Process from './sections/Process'
 import VideoGuide from './sections/VideoGuide'
 import Gallery from './sections/Gallery'
+import InstagramFeed from './sections/InstagramFeed'
 import VisionMission from './sections/VisionMission'
 import FinalCTA from './sections/FinalCTA'
 import Footer from './sections/Footer'
@@ -57,6 +58,7 @@ export default function App() {
         <Process />
         <VideoGuide />
         <Gallery />
+        <InstagramFeed />
         <VisionMission />
         <FinalCTA />
       </main>
