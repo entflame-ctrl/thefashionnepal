@@ -23,12 +23,12 @@ export default function InstagramFeed() {
       </Reveal>
 
       <Reveal delay={0.15} className="mt-14">
-        <div className="mx-auto max-w-3xl border border-white/15 bg-panel">
+        <div className="w-full border border-white/15 bg-panel">
           <iframe
             src={`${INSTAGRAM_URL}/embed`}
             title="TFN Instagram portfolio — @tfnrunway"
             loading="lazy"
-            className="h-[560px] w-full bg-white sm:h-[640px]"
+            className="h-[75vh] min-h-[620px] w-full bg-white sm:h-[85vh]"
             allowtransparency="true"
           />
         </div>
